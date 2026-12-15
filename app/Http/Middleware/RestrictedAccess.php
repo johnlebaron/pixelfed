@@ -77,6 +77,8 @@ class RestrictedAccess
         'api/v1/apps',
         'api/v1/instance',
         'api/v2/instance',
+        // Server version + feature flags, fetched by mobile apps before login
+        'api/v2.1/config',
         'api/nodeinfo/2.0.json',
         '.well-known/*',
 

@@ -36,7 +36,7 @@ in and let mobile apps connect.
 verification), logout, password reset, curated signup (`auth/sign_up`), app
 email verification, Mastodon remote auth and OIDC, parental-control and admin
 invites, `oauth/token`, `oauth/authorize`, `api/v1/apps`, `api/v1/instance`,
-`api/v2/instance`, nodeinfo, `.well-known/*`, `api/v1.1/auth/*`, `api/auth/*`,
+`api/v2/instance`, `api/v2.1/config`, nodeinfo, `.well-known/*`, `api/v1.1/auth/*`, `api/auth/*`,
 the health check, and the terms and privacy pages. `/register` is public only
 when `OPEN_REGISTRATION=true`, as in upstream. The upstream `loginAs*` entry
 was removed.

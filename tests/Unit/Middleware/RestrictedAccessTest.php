@@ -110,6 +110,7 @@ class RestrictedAccessTest extends TestCase
             'app registration api' => ['/api/v1/apps', 'POST'],
             'instance v1' => ['/api/v1/instance'],
             'instance v2' => ['/api/v2/instance'],
+            'mobile app config (v2.1)' => ['/api/v2.1/config'],
             'nodeinfo' => ['/api/nodeinfo/2.0.json'],
             'webfinger' => ['/.well-known/webfinger'],
             'in-app registration' => ['/api/v1.1/auth/iarpfc'],
